@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Product Rating Prediction | Academic Dashboard</title>
+    
+    <!-- Google Fonts & Font Awesome Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- External Custom Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ==========================================================
+         SIDEBAR NAVIGATION
+         ========================================================== -->
+    <div class="sidebar">
+        <div class="sidebar-logo">
+            <i class="fa-solid fa-chart-line"></i>
+            <div class="sidebar-logo-text">Predictor Console</div>
+        </div>
+        
+        <ul class="sidebar-menu">
+            <li class="sidebar-menu-item active" id="menu-overview">
+                <a href="#overview"><i class="fa-solid fa-house"></i> Overview</a>
+            </li>
+            <li class="sidebar-menu-item" id="menu-dataset">
+                <a href="#dataset"><i class="fa-solid fa-database"></i> Dataset Metrics</a>
+            </li>
+            <li class="sidebar-menu-item" id="menu-preprocessing">
+                <a href="#preprocessing"><i class="fa-solid fa-gears"></i> Preprocessing</a>
+            </li>
+            <li class="sidebar-menu-item" id="menu-models">
+                <a href="#models"><i class="fa-solid fa-table"></i> Model Results</a>
+            </li>
+            <li class="sidebar-menu-item" id="menu-chart">
+                <a href="#chart"><i class="fa-solid fa-chart-bar"></i> Accuracy Bar Chart</a>
+            </li>
+            <li class="sidebar-menu-item" id="menu-predictor">
+                <a href="#predictor"><i class="fa-solid fa-wand-magic-sparkles"></i> Live Predictor</a>
+            </li>
+            <li class="sidebar-menu-item" id="menu-pipeline">
+                <a href="#pipeline"><i class="fa-solid fa-diagram-project"></i> Pipeline Workflow</a>
+            </li>
+            <li class="sidebar-menu-item" id="menu-conclusion">
+                <a href="#conclusion"><i class="fa-solid fa-graduation-cap"></i> Conclusion</a>
+            </li>
+        </ul>
+    </div>
+
+    <!-- ==========================================================
+         MAIN CONTENT AREA
+         ========================================================== -->
+    <div class="main-content">
+        
+        <!-- HERO SECTION -->
+        <div class="hero" id="overview">
+            <div class="badge-academic">
+                <i class="fa-solid fa-university"></i> University Final Project
+            </div>
+            <h1 class="hero-title">Online Product Rating Prediction</h1>
+            <div class="hero-subtitle">
+                An End-to-End Big Data Analytics pipeline using NLP + Machine Learning to predict customer review scores (1–5 Stars) from raw customer text feedback.
+            </div>
+        </div>
+
+        <!-- SECTION 1: PROJECT OVERVIEW -->
+        <div class="section-card">
+            <div class="section-header">
+                <i class="fa-solid fa-circle-info"></i>
+                <div class="section-title">Project Overview & Objectives</div>
+            </div>
+            
+            <div class="overview-grid">
+                <div class="overview-text">
+                    <p>
+                        The goal of this project is to construct a robust machine learning system that interprets customer feedback textual logs and predicts corresponding rating categories (ranging from 1 to 5 stars). By engineering a pipeline capable of parsing syntax patterns, the dashboard presents the analysis of various classifiers.
+                    </p>
+                    <p>
+                        Using standard NLP vectorizers coupled with deep learning networks, the application evaluates 5 traditional classifiers along with an LSTM Neural Network, assessing predictive power and F1-Scores.
+                    </p>
+                    
+                    <div class="overview-badge-grid">
+                        <div class="tech-badge"><i class="fa-brands fa-python"></i> Python</div>
+                        <div class="tech-badge"><i class="fa-solid fa-brain"></i> NLTK NLP</div>
+                        <div class="tech-badge"><i class="fa-solid fa-code"></i> Scikit-Learn</div>
+                        <div class="tech-badge"><i class="fa-solid fa-microchip"></i> TensorFlow Keras</div>
+                        <div class="tech-badge"><i class="fa-solid fa-chart-pie"></i> Seaborn</div>
+                    </div>
+                </div>
+                
+                <div class="overview-illustration" style="text-align: center;">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=500&q=80" alt="Data Analytics" style="width: 100%; border-radius: 12px; border: 1px solid rgba(255,255,255,0.05); filter: brightness(0.8);">
+                </div>
+            </div>
+            
+            <!-- Horizontal Workflow steps -->
+            <div class="workflow-horizontal">
+                <div class="workflow-step-card">
+                    <i class="fa-solid fa-arrow-down-long"></i>
+                    <h4>1. Data Ingestion</h4>
+                    <p>Womens E-Commerce Clothing Reviews loaded and standardized</p>
+                </div>
+                <div class="workflow-connector-arrow"><i class="fa-solid fa-angle-right workflow-arrow"></i></div>
+                <div class="workflow-step-card">
+                    <i class="fa-solid fa-broom"></i>
+                    <h4>2. Text Normalization</h4>
+                    <p>Stopword filtering, regex sanitization, Porter Stemming</p>
+                </div>
+                <div class="workflow-connector-arrow"><i class="fa-solid fa-angle-right workflow-arrow"></i></div>
+                <div class="workflow-step-card">
+                    <i class="fa-solid fa-calculator"></i>
+                    <h4>3. Vectorization</h4>
+                    <p>5000 TF-IDF features stacked with engineered ratio metrics</p>
+                </div>
+                <div class="workflow-connector-arrow"><i class="fa-solid fa-angle-right workflow-arrow"></i></div>
+                <div class="workflow-step-card">
+                    <i class="fa-solid fa-chart-line"></i>
+                    <h4>4. Evaluation</h4>
+                    <p>Scoring multi-class models (Accuracy &amp; Weighted F1)</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- SECTION 2: DATASET METRICS CARDS -->
+        <div class="section-card" id="dataset">
+            <div class="section-header">
+                <i class="fa-solid fa-database"></i>
+                <div class="section-title">Dataset Metrics Information</div>
+            </div>
+            
+            <div class="metrics-grid">
+                <div class="metric-card blue">
+                    <div class="metric-icon-wrapper"><i class="fa-solid fa-list-check"></i></div>
+                    <div class="metric-val">8,000</div>
+                    <div class="metric-label">Total Sampled Records</div>
+                </div>
+                <div class="metric-card green">
+                    <div class="metric-icon-wrapper"><i class="fa-solid fa-list-ol"></i></div>
+                    <div class="metric-val">5,002</div>
+                    <div class="metric-label">Engineered Features</div>
+                </div>
+                <div class="metric-card orange">
+                    <div class="metric-icon-wrapper"><i class="fa-solid fa-tags"></i></div>
+                    <div class="metric-val">5</div>
+                    <div class="metric-label">Target Rating Classes</div>
+                </div>
+                <div class="metric-card purple">
+                    <div class="metric-icon-wrapper"><i class="fa-solid fa-sliders"></i></div>
+                    <div class="metric-val">80 / 20</div>
+                    <div class="metric-label">Train / Test Split Ratio</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- SECTION 3: DATA PREPROCESSING CHECKLIST -->
+        <div class="section-card" id="preprocessing">
+            <div class="section-header">
+                <i class="fa-solid fa-gears"></i>
+                <div class="section-title">Data Preprocessing &amp; Feature Engineering Checklist</div>
+            </div>
+            
+            <div class="checklist-grid">
+                <div class="checklist-card">
+                    <div class="checklist-top">
+                        <span class="checklist-title">Data Cleaning</span>
+                        <span class="checklist-badge">Complete</span>
+                    </div>
+                    <p class="checklist-desc">Null entries and repeating duplicate reviews are scrubbed to preserve clean statistical relevance.</p>
+                    <ul class="checklist-bullets">
+                        <li><i class="fa-solid fa-circle-check"></i> Drop rows with missing Text/Score</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Drop duplicates on Review Text</li>
+                        <li><i class="fa-solid fa-circle-check"></i> 0-index ratings range (0 to 4)</li>
+                    </ul>
+                </div>
+                
+                <div class="checklist-card">
+                    <div class="checklist-top">
+                        <span class="checklist-title">NLTK NLP Sanitization</span>
+                        <span class="checklist-badge">Complete</span>
+                    </div>
+                    <p class="checklist-desc">Review textual inputs are tokenized, normalized, and stemmed using computational linguistics libraries.</p>
+                    <ul class="checklist-bullets">
+                        <li><i class="fa-solid fa-circle-check"></i> Convert text to lowercase</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Strip HTML markup via Regex</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Remove punctuation/digits</li>
+                        <li><i class="fa-solid fa-circle-check"></i> NLTK Stopword filtering</li>
+                        <li><i class="fa-solid fa-circle-check"></i> NLTK Porter Stemming</li>
+                    </ul>
+                </div>
+                
+                <div class="checklist-card">
+                    <div class="checklist-top">
+                        <span class="checklist-title">Feature Engineering</span>
+                        <span class="checklist-badge">Complete</span>
+                    </div>
+                    <p class="checklist-desc">Synthesizing metadata predictors to aid standard bag-of-words token vector representations.</p>
+                    <ul class="checklist-bullets">
+                        <li><i class="fa-solid fa-circle-check"></i> review_length word counter</li>
+                        <li><i class="fa-solid fa-circle-check"></i> helpfulness_ratio metric</li>
+                        <li><i class="fa-solid fa-circle-check"></i> TF-IDF Vectorization (Max 5k)</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Scale meta columns (MinMax)</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Sparse hstack merging</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- SECTION 4: MODEL RESULTS TABLE -->
+        <div class="section-card" id="models">
+            <div class="section-header">
+                <i class="fa-solid fa-table"></i>
+                <div class="section-title">Model Comparison &amp; Experimental Results</div>
+            </div>
+            
+            <div class="table-container">
+                <table class="results-table">
+                    <thead>
+                        <tr>
+                            <th>Model Class</th>
+                            <th>Accuracy</th>
+                            <th>Weighted Precision</th>
+                            <th>Weighted Recall</th>
+                            <th>Weighted F1-Score</th>
+                            <th>Evaluation Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="best-model-row">
+                            <td>K-Nearest Neighbors (KNN, K=5)</td>
+                            <td>0.5763</td>
+                            <td>0.5714</td>
+                            <td>0.5763</td>
+                            <td>0.5732</td>
+                            <td>
+                                <span class="results-badge-best">
+                                    <i class="fa-solid fa-trophy"></i> Best Balance
+                                </span>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Linear SVM (LinearSVC)</td>
+                            <td>0.6131</td>
+                            <td>0.5745</td>
+                            <td>0.6131</td>
+                            <td>0.5303</td>
+                            <td>High Bias</td>
+                        </tr>
+                        <tr>
+                            <td>Logistic Regression</td>
+                            <td>0.6112</td>
+                            <td>0.5714</td>
+                            <td>0.6112</td>
+                            <td>0.5273</td>
+                            <td>Stable Linear</td>
+                        </tr>
+                        <tr>
+                            <td>Decision Tree</td>
+                            <td>0.6019</td>
+                            <td>0.4447</td>
+                            <td>0.6019</td>
+                            <td>0.4967</td>
+                            <td>Fast Overfit</td>
+                        </tr>
+                        <tr>
+                            <td>Naive Bayes (MultinomialNB)</td>
+                            <td>0.6012</td>
+                            <td>0.4374</td>
+                            <td>0.6012</td>
+                            <td>0.4891</td>
+                            <td>Baseline</td>
+                        </tr>
+                        <tr>
+                            <td>LSTM (Deep Learning)</td>
+                            <td>0.3925</td>
+                            <td>0.1541</td>
+                            <td>0.3925</td>
+                            <td>0.2213</td>
+                            <td>Under-trained</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- SECTION 5: ACCURACY COMPARISON CHART -->
+        <div class="section-card" id="chart">
+            <div class="section-header">
+                <i class="fa-solid fa-chart-bar"></i>
+                <div class="section-title">Model Accuracy Benchmark Chart</div>
+            </div>
+            
+            <div class="chart-container">
+                <!-- KNN Bar -->
+                <div class="chart-bar-group">
+                    <div class="chart-bar-label">
+                        <span>K-Nearest Neighbors (KNN)</span>
+                        <span>57.6%</span>
+                    </div>
+                    <div class="chart-bar-track">
+                        <div class="chart-bar-fill green" style="width: 57.6%">KNN (Best F1)</div>
+                    </div>
+                </div>
+                
+                <!-- Linear SVM -->
+                <div class="chart-bar-group">
+                    <div class="chart-bar-label">
+                        <span>Linear SVM</span>
+                        <span>61.3%</span>
+                    </div>
+                    <div class="chart-bar-track">
+                        <div class="chart-bar-fill blue" style="width: 61.3%">Max Acc</div>
+                    </div>
+                </div>
+                
+                <!-- Logistic Regression -->
+                <div class="chart-bar-group">
+                    <div class="chart-bar-label">
+                        <span>Logistic Regression</span>
+                        <span>61.1%</span>
+                    </div>
+                    <div class="chart-bar-track">
+                        <div class="chart-bar-fill blue" style="width: 61.1%">Linear</div>
+                    </div>
+                </div>
+                
+                <!-- Decision Tree -->
+                <div class="chart-bar-group">
+                    <div class="chart-bar-label">
+                        <span>Decision Tree</span>
+                        <span>60.2%</span>
+                    </div>
+                    <div class="chart-bar-track">
+                        <div class="chart-bar-fill blue" style="width: 60.2%">Tree</div>
+                    </div>
+                </div>
+                
+                <!-- Naive Bayes -->
+                <div class="chart-bar-group">
+                    <div class="chart-bar-label">
+                        <span>Naive Bayes (MultinomialNB)</span>
+                        <span>60.1%</span>
+                    </div>
+                    <div class="chart-bar-track">
+                        <div class="chart-bar-fill blue" style="width: 60.1%">NB</div>
+                    </div>
+                </div>
+                
+                <!-- LSTM -->
+                <div class="chart-bar-group">
+                    <div class="chart-bar-label">
+                        <span>LSTM Network (Deep Learning)</span>
+                        <span>39.3%</span>
+                    </div>
+                    <div class="chart-bar-track">
+                        <div class="chart-bar-fill orange" style="width: 39.3%">LSTM</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- SECTION 6: LIVE RATING PREDICTOR -->
+        <div class="section-card" id="predictor">
+            <div class="section-header">
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+                <div class="section-title">Interactive Live Rating Predictor (Heuristic NLP Sandbox)</div>
+            </div>
+            
+            <div class="predictor-container">
+                <div class="predictor-input-panel">
+                    <p style="font-size: 13px; color: var(--text-muted); margin-bottom: 5px;">
+                        Type a sample customer product review to estimate the predicted star rating index in real-time.
+                    </p>
+                    <textarea class="predictor-textarea" id="reviewText" placeholder="Enter review here... e.g., 'This shirt is wonderful! Absolutely beautiful material and it fits me perfectly. Highly recommended!'"></textarea>
+                    
+                    <button class="predictor-btn" onclick="predictRating()">
+                        <i class="fa-solid fa-gauge-high"></i> Compute Rating Prediction
+                    </button>
+                </div>
+                
+                <div class="predictor-results-panel">
+                    <div class="prediction-badge">Estimated Rating Output</div>
+                    <div class="prediction-score-big" id="scoreDisplay">5</div>
+                    
+                    <div class="predictor-stars" id="starContainer">
+                        <i class="fa-solid fa-star active"></i>
+                        <i class="fa-solid fa-star active"></i>
+                        <i class="fa-solid fa-star active"></i>
+                        <i class="fa-solid fa-star active"></i>
+                        <i class="fa-solid fa-star active"></i>
+                    </div>
+                    
+                    <p style="font-size: 11px; color: var(--text-muted); text-align: center; max-width: 80%;" id="verdictText">
+                        Highly positive evaluation. Model identifies strong keyword qualifiers.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- SECTION 7: WORKFLOW PIPELINE DIAGRAM -->
+        <div class="section-card" id="pipeline">
+            <div class="section-header">
+                <i class="fa-solid fa-diagram-project"></i>
+                <div class="section-title">Pipeline Workflow Diagram</div>
+            </div>
+            
+            <div class="pipeline-wrapper">
+                <div class="pipeline-node">
+                    <i class="fa-solid fa-file-csv"></i>
+                    <span>Raw Dataset</span>
+                </div>
+                <div class="pipeline-connector"><i class="fa-solid fa-chevron-right"></i></div>
+                
+                <div class="pipeline-node">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <span>Missing/Dedup</span>
+                </div>
+                <div class="pipeline-connector"><i class="fa-solid fa-chevron-right"></i></div>
+                
+                <div class="pipeline-node">
+                    <i class="fa-solid fa-scissors"></i>
+                    <span>NLTK Clean</span>
+                </div>
+                <div class="pipeline-connector"><i class="fa-solid fa-chevron-right"></i></div>
+                
+                <div class="pipeline-node">
+                    <i class="fa-solid fa-cubes"></i>
+                    <span>TF-IDF Vector</span>
+                </div>
+                <div class="pipeline-connector"><i class="fa-solid fa-chevron-right"></i></div>
+                
+                <div class="pipeline-node">
+                    <i class="fa-solid fa-object-group"></i>
+                    <span>hstack Merge</span>
+                </div>
+                <div class="pipeline-connector"><i class="fa-solid fa-chevron-right"></i></div>
+                
+                <div class="pipeline-node best-node">
+                    <i class="fa-solid fa-sliders"></i>
+                    <span>KNN Model</span>
+                </div>
+                <div class="pipeline-connector"><i class="fa-solid fa-chevron-right"></i></div>
+                
+                <div class="pipeline-node">
+                    <i class="fa-solid fa-envelope-open-text"></i>
+                    <span>Saved Output</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- SECTION 8: CONCLUSION -->
+        <div class="section-card" id="conclusion">
+            <div class="section-header">
+                <i class="fa-solid fa-graduation-cap"></i>
+                <div class="section-title">Project Conclusion &amp; Key Takeaways</div>
+            </div>
+            
+            <div class="overview-text">
+                <p>
+                    This analytics demonstration serves as a complete blueprint showing the effectiveness of combining NLP and standard class prediction algorithms.
+                </p>
+                <ul class="conclusion-list">
+                    <li>
+                        <strong>Feature Stacking Advantage:</strong> Stacking textual TF-IDF tokens with engineered metrics like review length and helpfulness ratios improves model context.
+                    </li>
+                    <li>
+                        <strong>Classification Limits:</strong> High bias models like Linear SVM achieved higher raw accuracy (61.3%), but models like KNN (K=5) presented a more robust F1-Score profile across all 5 classes due to balanced class weighting.
+                    </li>
+                    <li>
+                        <strong>LSTM Prospects:</strong> The LSTM model scored lower accuracy (39.3%) within 5 epochs, highlighting the need for larger pre-training phases and fine-tuning on highly unbalanced review datasets.
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- FOOTER -->
+        <div class="footer">
+            <p>
+                Online Product Rating Prediction Project &copy; 2026. Prepared for University Big Data Analytics Submission.
+            </p>
+            <p>
+                Created with <i class="fa-solid fa-heart" style="color: var(--danger-color);"></i> in Python &amp; JavaScript.
+            </p>
+        </div>
+
+    </div>
+
+    <!-- External Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

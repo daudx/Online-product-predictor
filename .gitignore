@@ -1,0 +1,43 @@
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+virtualenv/
+
+# IDE and editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Environments / Secrets
+.env
+*.env
+.venv
+.env.local
+.env.*.local
+
+# Optional: Large datasets or models
+# Uncomment the lines below if you do not want to track datasets or trained models in Git.
+# (Git is not optimized for large files, though files under 100MB are supported by GitHub)
+# backend/dataset/
+# backend/models/*.h5
+# backend/models/*.pkl
